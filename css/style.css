@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+margin: 0;
+padding: 0;
+}
+body{
+    font-family: "Open Sans", sans-serif;
+}
+
+.contenar{
+    width:1320px;   
+    margin: 0 auto;
+    
+   
+}
+/* ========================= nav start===================== */
+nav{
+    padding-top: 35px;
+    background: url("../images/banner.png");
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    
+   
+}
+nav .perent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    margin-left: 60px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    transition: 0.4s;
+
+}
+nav ul li a:hover{
+    color: #000000;
+    
+}
+/* ===================================nav end============================== */
+/* =================================== banner start ============================== */
+#banner{
+    background: url("../images/banner.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 401px;
+    padding-bottom: 462px;
+}
+#banner .contenar h4{
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 7px;
+    color: #FFC178;
+    margin-bottom:37.78px ;
+}
+#banner .contenar h1{
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 100px;
+    color: #FFFFFF;
+    padding-bottom: 20px;
+    
+}
+#banner .contenar h2{
+    font-size:88px ;
+    font-weight: 400;
+    line-height: 100px;
+    color: #FFFFFF;
+
+}
+
+
+/* ===================================banner end============================== */
+/* =================================== nusa start========================== */
+
+#nusa{
+    padding-top: 320px;
+    padding-bottom: 357px;
+    background-color: #000000;
+}
+#nusa .imgtext{
+    display: flex;
+}
+
+#nusa .img_area{
+    width: 50%;
+    
+}
+#nusa .text_area{
+    width:50%;
+   
+    padding-top: 44px;
+
+}
+#nusa .text_area h4{
+    font-size: 18px;
+    font-weight:700;
+    letter-spacing:6px ;
+    color: #FFC178;
+    padding-bottom: 13px;
+    
+}
+#nusa .text_area h2{
+    font-size: 64px;
+    font-weight:700 ;
+    color:#FFFFFF;
+    width: 496px;
+    padding-bottom: 13px;
+
+
+}
+#nusa .text_area p{
+    font-size: 14px;
+    font-weight:600 ;
+    line-height:32px ;
+    color:#FFFFFF;
+    padding-bottom: 66px;
+
+
+}
+
+#nusa .text_area a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight:700 ;
+    color:#FBD784;
+}
+
+
+
+
+/* =================================== nusa end============================*/
+/* =================================== nusa end============================*/
+
+#bromo{
+    background:#000000;
+}
+
+.bromoimg{
+background: url("../images/image\ 2\ 1.jpg");
+height: 964px;
+display: flex;
+justify-content: center;
+align-items: end;
+}
+#bromo .text_area{
+    text-align: center;
+    bottom: 0;
+}
+#bromo .contenar h4{
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing:6px ;
+    color: #FBD784;
+    padding-bottom: 13px;
+    text-transform: uppercase;
+
+    
+}
+
+#bromo .contenar h2{
+    font-size: 64px;
+    font-weight: 700;
+    color: #FFFFFF;
+    width: 932px;
+    
+    padding-bottom: 14px;
+    text-transform: uppercase;
+    margin: 0 auto;
+
+}
+#bromo .contenar p{
+    font-size: 15px;
+    font-weight: 400;
+    width:893px ;
+    line-height: 32px;
+    color: #FFFFFF;
+    padding-bottom: 26px;
+    text-transform: uppercase;
+    margin: 0 auto;
+    
+}
+#bromo .contenar a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    color: #FBD784;
+    text-transform:uppercase ;
+    display: inline-block;
+    padding-bottom: 32.92px;
+
+}
+
+/* =================================== nusa end============================*/
+/* =================================== our start============================*/
+
+#our{
+    background: #000000;
+    padding-top:295px ;
+    padding-bottom: 190px;
+}
+#our .textimg{
+    display: flex;
+    
+}
+
+#our .textimg .text_area{
+    width: 50%;
+    padding-top: 153px;
+    
+}
+#our .textimg .text_area h4{
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: #FBD784;
+    text-transform: uppercase;
+    padding-bottom: 19px;
+}
+#our .textimg .text_area h2{
+    font-size:64px ;
+    font-weight: 700;
+    color:#FFFFFF ;
+    text-transform: uppercase;
+    width: 663px;
+    padding-bottom: 19px;
+}
+#our .textimg .text_area p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #FFFFFF;
+    padding-bottom: 47px;
+    width: 665px;
+}
+#our .textimg .text_area a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    color: #FBD784;
+
+}
+#our .textimg .img_area{
+    width: 50%;
+    
+   
+}
+#our .textimg .img_area img{
+    width: 628px;
+    height: 799px;
+}
+/* =================================== our end============================*/
+/* ============================= fotter_top start=====================*/
+#top{
+    background: #000000;
+}
+#top .imgtext{
+     display: flex;
+     justify-content: space-between;
+}
+#top .img_area{
+    width: 70%;
+    
+}
+#top .text_area{
+    width: 30%;
+    
+}
+#top .text_area a{
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: -0.3px;
+    color:#FFFFFF ;
+    display: inline-block;
+    
+}
+#top .text{
+    display:flex ;
+    align-items: center;
+    gap: 15px;
+    
+}
+#top .text_area a:last-child{
+    font: 17px;
+    font-weight: 700;
+    color: #000000;
+    border: 1px solid black;
+    background: #FFA343;
+    padding: 17px;
+    border-radius: 10px;
+    
+    display: inline-block;
+}
+
+/* ============================ fotter_top end============================*/
+/* ============================ fotter_bottom start============================*/
+
+#bottom{
+    background: #000000;
+    padding-top:42px ;
+    padding-bottom: 178px;
+}
+#bottom .perent{
+    display: flex;
+    justify-content: space-between;
+}
+#bottom .one{
+    width: 35%;
+   
+}
+#bottom .tow{
+    width: 20%;
+   
+}
+#bottom .three{
+    width: 20%;
+    
+}
+#bottom .four{
+    width: 20%;
+}
+#bottom .perent .one h2{
+    font-size:36px ;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    color: #FFFFFF;
+    width: 405px;
+    padding-bottom: 49px;
+}
+#bottom .perent .one h4{
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: -0.2px;
+    color: #FFFFFF;
+    padding: 16.59px;
+}
+#bottom .perent .one .one_perent{
+    text-decoration: none;
+    gap:29px;
+    color: #FFFFFF;
+    font-size: 25px;
+    display: inline-block;
+
+}
+#bottom .perent .one_perent ul{
+    display: flex;
+    gap: 20px;
+}
+#bottom .perent .one_perent ul li{
+    list-style: none;
+}
+
+#bottom .perent .tow h4{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.23px;
+    color: #FFD1A0;
+    padding-bottom: 11.67px;
+}
+#bottom .perent .tow ul li{
+    list-style: none;
+    font-size: 19px;
+    font-weight: 400;
+    letter-spacing: -0.2px;
+    color: #FFFFFF;
+    gap: 8.93px;
+    
+}
+#bottom .perent .three h4{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.23px;
+    color: #FFD1A0;
+    padding-bottom: 11.67px;
+}
+#bottom .perent .three ul li{
+    list-style: none;
+    font-size: 19px;
+    font-weight: 400;
+    letter-spacing: -0.2px;
+    color: #FFFFFF;
+    gap: 8.93px;
+    
+}
+#bottom .perent .four h4{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.23px;
+    color: #FFD1A0;
+    padding-bottom: 11.67px;
+}
+#bottom .perent .four ul li{
+    list-style: none;
+    font-size: 19px;
+    font-weight: 400;
+    letter-spacing: -0.2px;
+    color: #FFFFFF;
+    gap: 8.93px;
+    
+}
+
+
+
+/* ============================ fotter_bottom end============================*/
